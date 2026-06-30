@@ -14,7 +14,7 @@ require (
 	github.com/rancher/lasso v0.0.0-20210616224652-fc3ebd901c08
 	github.com/rancher/wrangler v0.8.10
 	github.com/rancher/wrangler-api v0.6.0
-	github.com/sirupsen/logrus v1.4.2
+	github.com/sirupsen/logrus v1.8.3
 	github.com/urfave/cli v1.22.1
 	golang.org/x/sync v0.0.0-20200625203802-6e8e738ad208 // indirect
 	k8s.io/api v0.18.8
