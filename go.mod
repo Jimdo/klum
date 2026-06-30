@@ -12,7 +12,7 @@ require (
 	github.com/imdario/mergo v0.3.7 // indirect
 	github.com/json-iterator/go v1.1.9 // indirect
 	github.com/rancher/lasso v0.0.0-20210616224652-fc3ebd901c08
-	github.com/rancher/wrangler v0.8.10
+	github.com/rancher/wrangler v0.8.11
 	github.com/rancher/wrangler-api v0.6.0
 	github.com/sirupsen/logrus v1.4.2
 	github.com/urfave/cli v1.22.1
